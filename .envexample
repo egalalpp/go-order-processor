@@ -1,0 +1,10 @@
+DB_URL=postgres://user:userpassword@192.168.x.xx:5432/postgres?sslmode=disable
+
+REDIS_ADDR=192.168.x.xx:6379
+REDIS_PASSWORD=password
+REDIS_DB=0
+REDIS_TTL_SECONDS=300
+
+KAFKA_BROKER=192.168.x.xx:9092
+KAFKA_TOPIC=orders
+KAFKA_GROUP_ID=order_processor_group
